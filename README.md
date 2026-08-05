@@ -34,3 +34,11 @@ https://github.com/9138noms/NuclearOption-LocalizationInstaller/releases/latest
 
 - Translation: auto-generated via Google Translate
 - Based on the same plugin used by the Korean, German, French, Spanish, Russian, Ukrainian, Belarusian and Portuguese patches
+
+## Source code
+
+This mod ships `LocalizationPatch.dll`, a BepInEx plugin. Its full source is published
+at **https://github.com/9138noms/NuclearOption-LocalizationPatch** — no obfuscation, no network access, no code outside the game folder.
+
+The same plugin binary is shared by every language patch; only the `.json` and the font
+differ between them.
